@@ -3,10 +3,9 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve --port 4200 --serve-path /user-app/ --base-href /user-app/",
-    "build": "ng build --base-href /user-app/",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "start": "ng serve --port 4200 --serve-path /user-app/",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development"
   },
   "prettier": {
     "printWidth": 100,
